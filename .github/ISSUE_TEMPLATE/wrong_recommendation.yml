@@ -1,0 +1,18 @@
+name: Wrong item recommendation
+description: A consumable recommended for a class, spec or tier is wrong or missing.
+title: "[Data] "
+labels: ["data", "from-game"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong?
+      description: Which item, for which spec and tier, and what it should be instead (a source link helps).
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Added automatically by RaidStock - includes your spec and active preset.
+      render: text

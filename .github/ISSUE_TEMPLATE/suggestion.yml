@@ -1,0 +1,18 @@
+name: Suggestion
+description: An idea or feature for RaidStock.
+title: "[Idea] "
+labels: ["enhancement", "from-game"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Your idea
+      description: What should RaidStock do, and how would it help your raid preparation?
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Added automatically by RaidStock.
+      render: text

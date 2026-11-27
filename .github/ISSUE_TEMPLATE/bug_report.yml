@@ -1,0 +1,21 @@
+name: Bug report
+description: Something in RaidStock is broken or behaves unexpectedly.
+title: "[Bug] "
+labels: ["bug", "from-game"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! If you came from the in-game Report panel, everything below is already filled in - check it and press Submit.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Added automatically by RaidStock (/rs report). Paste /rs errors output here if you have it.
+      render: text
